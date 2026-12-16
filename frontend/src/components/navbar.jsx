@@ -17,7 +17,7 @@ export const NavBar = () => {
                     to="/home"
                     className="text-lg font-bold text-white hover:text-gray-300"
                 >
-                    mavunohub
+                    Allspace Furniture
                 </Link>
 
                 {/* Navigation */}

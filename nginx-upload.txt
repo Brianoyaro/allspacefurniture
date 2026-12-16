@@ -1,7 +1,7 @@
 PM2 backend:
 -----------------------------------
 npm run prod
-pm2 start npm --name mavunohub-api -- start
+pm2 start npm --name allspacefurniture-api -- start
 pm2 startup
 pm2 save
 
@@ -12,13 +12,13 @@ npm install
 npm run build
 
 
-create /etc/nginx/sites-available/mavunohub.online with the following:
+create /etc/nginx/sites-available/allspacefurniture.online with the following:
 ----------------------------------------------------------------------------
 server {
     listen 80;
-    server_name mavunohub.online;
+    server_name allspacefurniture.online;
 
-    root /home/brian/mavunohub.online/frontend;
+    root /home/brian/allspacefurniture.online/frontend;
     index index.html;
 
     location / {
@@ -28,9 +28,9 @@ server {
 
 server {
     listen 80;
-    server_name admin.mavunohub.online;
+    server_name admin.allspacefurniture.online;
 
-    root /home/brian/mavunohub.online/admin-frontend;
+    root /home/brian/allspacefurniture.online/admin-frontend;
     index index.html;
 
     location / {
@@ -40,7 +40,7 @@ server {
 
 server {
     listen 80;
-    server_name api.mavunohub.online;
+    server_name api.allspacefurniture.online;
 
     client_max_body_size 50M;
 
@@ -58,15 +58,15 @@ server {
 
 
 Enable the sites and install certificates:
-sudo ln -s /etc/nginx/sites-available/mavunohub.online /etc/nginx/sites-enabled/mavunohub.online
+sudo ln -s /etc/nginx/sites-available/allspacefurniture.online /etc/nginx/sites-enabled/allspacefurniture.online
 sudo nginx -t
 sudo systemctl reload nginx
 
 sudo apt install certbot python3-certbot-nginx -y
 sudo certbot --nginx \
-  -d mavunohub.online \
-  -d admin.mavunohub.online \
-  -d api.mavunohub.online
+  -d allspacefurniture.online \
+  -d admin.allspacefurniture.online \
+  -d api.allspacefurniture.online
 
 
 
@@ -76,19 +76,19 @@ Miscellanous (PM2 management)
 pm2 list
 
 # View logs
-pm2 logs mavunohub-api
+pm2 logs allspacefurniture-api
 
 # Monitor CPU/Memory usage
 pm2 monit
 
 # Restart application
-pm2 restart mavunohub-api
+pm2 restart allspacefurniture-api
 
 # Stop application
-pm2 stop mavunohub-api
+pm2 stop allspacefurniture-api
 
 # Delete from PM2
-pm2 delete mavunohub-api
+pm2 delete allspacefurniture-api
 
 # View detailed info
-pm2 show mavunohub-api
+pm2 show allspacefurniture-api

@@ -143,7 +143,7 @@ export const Footer = () => {
                             to="/"
                             className="inline-block text-xl font-extrabold tracking-tight text-white transition hover:text-blue-400"
                         >
-                            mavunohub
+                            Allspace Furniture
                         </Link>
 
                         <p className="mt-3 max-w-md text-sm leading-6 text-gray-400">
@@ -164,7 +164,7 @@ export const Footer = () => {
                                         href={social.href}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        aria-label={`Follow mavunohub on ${social.name}`}
+                                        aria-label={`Follow Allspace Furniture on ${social.name}`}
                                         className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-800 text-gray-400 transition hover:bg-blue-600 hover:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-gray-900"
                                     >
                                         {social.icon}
@@ -242,7 +242,7 @@ export const Footer = () => {
                 {/* Bottom */}
                 <div className="flex flex-col gap-3 text-center sm:flex-row sm:items-center sm:justify-between sm:text-left">
                     <p className="text-xs text-gray-500 sm:text-sm">
-                        © {currentYear} mavunohub. All rights reserved.
+                        © {currentYear} Allspace Furniture. All rights reserved.
                     </p>
 
                     <p className="text-xs text-gray-500 sm:text-sm">

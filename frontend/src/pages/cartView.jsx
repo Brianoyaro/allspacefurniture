@@ -97,7 +97,7 @@ export const Cart = () => {
     // };
     const handleCheckout = () => {
         const phoneNumber = import.meta.env.VITE_APP_WHATSAPP_NUMBER || "254722474626";
-        const baseUrl = `https://mavunohub.online`
+        const baseUrl = `https://allspacefurniture.online`
         const orderDetails = cart
             .map((item) => {
                 const itemTotal =

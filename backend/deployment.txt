@@ -5,7 +5,7 @@ git pull
 npm ci
 npx sequelize-cli db:migrate
 npm run sitemap
-pm2 restart mavunohub-api
+pm2 restart allspacefurniture-api
 
 
-is handled by the commands: npm run prod + pm2 restart mavunohub.online
+is handled by the commands: npm run prod + pm2 restart allspacefurniture.online
