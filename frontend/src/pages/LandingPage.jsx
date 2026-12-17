@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 
 const slides = [
     {
-        image: "/carousal-images/grey sofa.jpg",
+        image: "/carousal-images/maroon sofa.webp",
         eyebrow: "Comfort Meets Style",
         title: "Furniture That Makes Your Space Feel Like Home",
         description:
@@ -21,7 +21,7 @@ const slides = [
         buttonLink: "/products",
     },
     {
-        image: "/carousal-images/leather_brown.jpg",
+        image: "/carousal-images/timeless laid back chair.jpg",
         eyebrow: "Timeless Design",
         title: "Classic Pieces. Lasting Impressions.",
         description:
@@ -39,7 +39,7 @@ const slides = [
         buttonLink: "/products?category=Office",
     },
     {
-        image: "/carousal-images/white_chair_along_table.jpg",
+        image: "/carousal-images/wooden book shelf.jpg",
         eyebrow: "Designed For You",
         title: "Beautiful Furniture For Every Corner",
         description:
@@ -409,8 +409,8 @@ export const LandingPage = () => {
                         <div className="grid grid-cols-2 gap-3 sm:gap-5">
                             <div className="overflow-hidden rounded-2xl">
                                 <img
-                                    src="/carousal-images/netlike_white.jpg"
-                                    alt="Furniture detail"
+                                    src="/carousal-images/black chair.jpg"
+                                    alt="Furniture Black chair"
                                     className="h-52 w-full object-cover transition duration-500 hover:scale-105 sm:h-72"
                                     loading="lazy"
                                 />
@@ -418,8 +418,8 @@ export const LandingPage = () => {
 
                             <div className="mt-8 overflow-hidden rounded-2xl sm:mt-12">
                                 <img
-                                    src="/carousal-images/workstation chair.jpg"
-                                    alt="Workstation chair"
+                                    src="/carousal-images/white chairs sofas.jpg"
+                                    alt="White chairs and sofas"
                                     className="h-52 w-full object-cover transition duration-500 hover:scale-105 sm:h-72"
                                     loading="lazy"
                                 />
